@@ -58,11 +58,12 @@ android {
 
 dependencies {
     // ViaLink SDK (로컬 AAR)
-    implementation(files("libs/vialink-android-sdk-3.2.25.aar"))
+    implementation(files("libs/vialink-android-sdk-3.2.26.aar"))
 
     // SDK 런타임 의존성 (AAR에 포함되지 않으므로 앱에서 제공)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.okhttp)
+    implementation(libs.android.installreferrer)
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
