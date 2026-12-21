@@ -114,6 +114,10 @@ class MainActivity : ComponentActivity() {
 }
 ```
 
+A link can carry up to two extra path values (`https://vialink.app/{slug}/{code}/PARTNER_001/USER_001`).
+`data.dynamicValues` gives them split by segment (`["PARTNER_001", "USER_001"]`, `null` when absent), and
+`data.params["_dynamic"]` holds the same value joined with `/`.
+
 ### 3. Pull API
 
 ```kotlin
